@@ -1,0 +1,40 @@
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">🛒</div>
+                <span class="logo-text">LatinShop</span>
+            </a>
+
+            <div class="search-bar">
+                <select class="search-select" id="searchCategory">
+                    <option value="all">Todas las categorías</option>
+                    <option value="electronics">Electrónica</option>
+                    <option value="fashion">Moda</option>
+                    <option value="home">Hogar</option>
+                    <option value="sports">Deportes</option>
+                    <option value="books">Libros</option>
+                    <option value="toys">Juguetes</option>
+                </select>
+                <input type="text" class="search-input" placeholder="¿Qué estás buscando?">
+                <button class="search-btn">
+                    <span class="search-icon">🔍</span>
+                </button>
+            </div>
+
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="{% url 'tienda:tienda' %}" class="nav-link">Tienda</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <div class="nav-buttons">
+                    <a href="#login" class="btn btn-login">Login</a>
+                    <a href="#registro" class="btn btn-register">Registro</a>
+                </div>
+            </ul>
+        </div>
+    </nav>
